@@ -271,7 +271,7 @@ export default function TheCottagesPage() {
                   </li>
                   <li className="flex items-start gap-2">
                     <span className="text-[#C5A059] mt-1">•</span>
-                    <span><strong>Ideal For:</strong> Families, luxury living, larger homes</span>
+                    <span><strong>Ideal For:</strong> Larger floor plans, luxury living</span>
                   </li>
                 </ul>
                 <Link

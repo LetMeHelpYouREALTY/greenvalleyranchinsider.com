@@ -97,7 +97,7 @@ export default function AreaGuidePage() {
     {
       icon: MapPin,
       title: 'Prime Location',
-      description: 'Close to Las Vegas amenities while maintaining suburban tranquility and safety.',
+      description: 'Close to Las Vegas amenities in a suburban setting.',
     },
   ];
 

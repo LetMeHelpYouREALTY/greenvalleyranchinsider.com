@@ -229,7 +229,7 @@ export const researchAgent = new Agent({
   When researching a lead, you MUST specifically look for:
   1. Proximity to The District at Green Valley Ranch (shopping/dining center)
   2. Recent sales trends in the Henderson, NV 89052 market (last 90 days)
-  3. School ratings for Vanderburg Elementary and Glen Taylor Elementary
+  3. Zoned CCSD school names (for example Vanderburg Elementary and Glen Taylor Elementary); no school ratings
   4. Neighborhood-specific details for Mystic Bay, The Cottages, or GVR Estates
   5. Home values, market comparisons, and luxury features
   6. Local amenities, gated community features, and lifestyle benefits

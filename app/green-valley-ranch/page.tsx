@@ -159,8 +159,8 @@ export default function GreenValleyRanchPage() {
                 <div className="text-slate-600">Planned Community</div>
               </div>
               <div className="text-center">
-                <div className="text-3xl font-bold text-[#C5A059] mb-2">Est.</div>
-                <div className="text-slate-600">Well-Established</div>
+                <div className="text-3xl font-bold text-[#C5A059] mb-2">Mature</div>
+                <div className="text-slate-600">Landscaping</div>
               </div>
             </div>
           </div>

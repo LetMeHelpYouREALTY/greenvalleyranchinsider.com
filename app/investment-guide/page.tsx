@@ -60,9 +60,9 @@ export default function InvestmentGuidePage() {
       description: 'Strong employment in Las Vegas metro area supports rental demand',
     },
     {
-      factor: 'School Quality',
+      factor: 'Named Public Schools',
       impact: 'High',
-      description: 'Nearby public schools maintain property values and attract families',
+      description: 'Buyers often ask which CCSD schools are zoned for an address; check zoning with CCSD',
     },
     {
       factor: 'Amenities',
@@ -126,7 +126,7 @@ export default function InvestmentGuidePage() {
           <div className="prose prose-lg max-w-none">
             <h2 className="text-3xl font-bold text-[#0F172A] mb-6">Why Invest in Green Valley Ranch?</h2>
             <p className="text-lg text-slate-700 leading-relaxed mb-4">
-              Green Valley Ranch offers attractive investment opportunities for real estate investors. The master-planned community's established reputation, nearby public schools, and prime Henderson location create a stable foundation for rental income and property appreciation.
+              Green Valley Ranch offers attractive investment opportunities for real estate investors. The master-planned community's amenities, mature landscaping, and prime Henderson location create a stable foundation for rental income and property appreciation.
             </p>
             <p className="text-lg text-slate-700 leading-relaxed mb-4">
               Whether you're interested in long-term rental properties, fix-and-flip opportunities, or building a portfolio, Green Valley Ranch's diverse neighborhoods provide options for various investment strategies.
